@@ -55,7 +55,7 @@ Tecnologías Utilizadas
 
 -SQLite3
 
--Colorama (opcional)
+-Colorama 
 
 
 Cómo ejecutar el proyecto
