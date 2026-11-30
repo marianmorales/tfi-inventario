@@ -36,6 +36,7 @@ Tabla: productos
 Campos:
 
 Campo	Tipo
+
 id	INTEGER PRIMARY KEY AUTOINCREMENT
 
 nombre	TEXT NOT NULL
